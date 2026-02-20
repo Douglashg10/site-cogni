@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COGNI - Desenvolvimento Cognitivo</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- MENU -->
+  <nav>
+    <div class="logo">
+      <img src="./imagens/cogni-logo.jpg" alt="Logo Cogni">
+    </div>
+
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><button class="btn-login" onclick="abrirLogin()">Login</button></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <h1>Desenvolvimento Cognitivo para uma Vida Ativa</h1>
+      <p>Estimulamos memória, atenção e raciocínio com atividades especializadas.</p>
+      <button class="btn-primary">Saiba Mais</button>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="sobre" id="sobre">
+      <h2>Quem Somos</h2>
+      <p>
+        A COGNI é uma clínica especializada em desenvolvimento cognitivo para idosos,
+        promovendo saúde mental, autonomia e qualidade de vida.
+      </p>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="servicos" id="servicos">
+      <h2>Nossos Serviços</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Treino de Memória</h3>
+          <p>Atividades práticas para fortalecer memória de curto e longo prazo.</p>
+        </div>
+
+        <div class="card">
+          <h3>Raciocínio Lógico</h3>
+          <p>Jogos e desafios para estimular a capacidade analítica.</p>
+        </div>
+
+        <div class="card">
+          <h3>Socialização</h3>
+          <p>Dinâmicas em grupo que fortalecem vínculos e bem-estar emocional.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANOS -->
+    <section class="planos" id="planos">
+      <h2>Planos</h2>
+
+      <div class="cards">
+        <div class="card plano">
+          <h3>Básico</h3>
+          <p>2 aulas semanais</p>
+          <strong>R$ 199/mês</strong>
+        </div>
+
+        <div class="card plano destaque">
+          <h3>Premium</h3>
+          <p>4 aulas semanais + avaliação</p>
+          <strong>R$ 349/mês</strong>
+        </div>
+
+        <div class="card plano">
+          <h3>Personalizado</h3>
+          <p>Plano individual</p>
+          <strong>Consultar</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="depoimentos" id="depoimentos">
+      <h2>Depoimentos</h2>
+
+      <div class="cards">
+        <div class="card">
+          <p>"Minha memória melhorou muito!"</p>
+          <strong>- Dona Maria</strong>
+        </div>
+
+        <div class="card">
+          <p>"Ambiente acolhedor e profissional."</p>
+          <strong>- Sr. João</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contato">
+      <h2>Entre em contato</h2>
+      <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <textarea rows="4" placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </div>
+
+  <!-- MODAL LOGIN -->
+  <div class="modal" id="modalLogin">
+    <div class="modal-content">
+      <span class="fechar" onclick="fecharLogin()">&times;</span>
+      <h2>Login</h2>
+      <input type="text" id="usuario" placeholder="Usuário">
+      <input type="password" id="senha" placeholder="Senha">
+      <button onclick="login()">Entrar</button>
+      <p id="mensagemLogin"></p>
+    </div>
+  </div>
+
+ <script src="script.js" defer></script>
+</body>
+</html>
